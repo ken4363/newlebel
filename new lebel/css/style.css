@@ -1,0 +1,50 @@
+
+ body {
+    background-color: rgb(223, 224, 224);
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    gap: 60px;
+    margin: 55px;
+}
+.form-a1{
+    font-size: 20px;
+}
+.form-a2 {
+    background-color: rgb(255, 255, 255);
+    padding: 35px;
+    border-radius: 7px;
+    box-shadow: 1px 3px 9px;
+}
+.box input {
+    padding: 10px;
+    border-radius: 4px;
+    margin: 5px;
+    width: 90%;
+}
+.log {
+    width: 95%;
+    background-color: rgb(1, 1, 241);
+    padding: 10px;
+    border-radius: 4px;
+    color: white;
+    text-align: center;
+    margin: 5px;
+}
+.forget {
+    text-align: center;
+}
+.account {
+    padding: 10px;
+    background-color: rgb(255, 255, 255);
+    color: white;
+    border-radius: 4px;
+    margin-left: 50px;
+    margin-top: 5px;
+    margin-right: 50px;
+    text-align: center;
+
+}
